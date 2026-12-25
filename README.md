@@ -1,96 +1,119 @@
-# Hi I'm Harshvardhan Jadhav
+# Hi 👋, I'm Harshvardhan Jadhav
 
-### Backend & Cloud-Focused Software Developer
+### Backend-Focused Developer | Cloud & DevOps Enthusiast
 
-Building scalable backend applications, real-time systems, and cloud-deployed solutions.
+Building backend applications, real-time systems, and scalable solutions.
 
-Interested in **Backend Engineering, AWS, DevOps, System Design, and Distributed Systems.**
-
----
-
-## About Me
-
-- Building full-stack and backend-focused applications using the MERN stack.
-- Developing real-time systems using Socket.IO and Redis.
-- Building and deploying production applications using AWS and Docker.
-- Working with Docker Compose, CI/CD pipelines, and cloud infrastructure.
-- Configuring Linux servers, Nginx, HTTPS, and production environments.
-- Practicing Data Structures & Algorithms using Java.
-- Exploring Kubernetes, distributed systems, and scalable backend architecture.
+Passionate about **Backend Engineering, Cloud Computing, DevOps, System Design, and Distributed Systems.**
 
 ---
 
-## Tech Stack
+## 👨‍💻 About Me
+
+- 🎓 Computer Engineering student at Modern Education Society's College of Engineering, Pune.
+- 💻 Building backend-focused and full-stack applications using the MERN stack.
+- ⚡ Exploring real-time architectures using Socket.IO and Redis.
+- ☁️ Working with AWS and cloud deployment workflows.
+- 🐳 Containerizing applications using Docker and Docker Compose.
+- 🔄 Implementing CI/CD pipelines using GitHub Actions.
+- 🖥️ Working with Linux, Nginx, HTTPS, and production server configurations.
+- 🧠 Solved **100+ LeetCode problems** using Java.
+- 🚀 Interested in backend architecture, distributed systems, and cloud-native technologies.
+
+---
+
+## 🛠️ Tech Stack
 
 ### Programming Languages
-Java, JavaScript, SQL
 
-### Frontend
-HTML, CSS, JavaScript, React.js
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### Backend
-Node.js, Express.js, REST APIs, JWT Authentication, Socket.IO
+### Frontend Development
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+### Backend Development
+
+![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-black?style=for-the-badge&logo=socket.io&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 
 ### Database & Caching
-MongoDB, Mongoose, Redis
+
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ### Cloud & DevOps
-AWS EC2, AWS S3, CloudFront, Docker, Docker Compose, Kubernetes, GitHub Actions, CI/CD
 
-### Tools & Platforms
-Git, GitHub, Linux, Nginx, Postman, Vercel, Render, Cloudinary, Firebase
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-### Core Concepts
-Data Structures & Algorithms, OOP, System Design, Authentication, Real-Time Communication, Distributed Systems
+### Developer Tools & Platforms
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)
 
 ---
 
-# Featured Projects
+# 🚀 Featured Projects
 
-## 1. WhatsApp Clone — Production-Deployed Real-Time Messaging Application
+## 1. WhatsApp Clone — Real-Time Messaging Application
 
-A full-stack real-time messaging application inspired by WhatsApp, built with the MERN stack and deployed on AWS.
+A full-stack messaging application inspired by WhatsApp, built using the MERN stack and Socket.IO, with cloud deployment and containerization.
 
-Designed to implement practical backend engineering concepts, authentication, real-time communication, file handling, and production deployment.
+The project focuses on practical backend engineering concepts, real-time communication, authentication, file handling, and production infrastructure.
 
 ### Key Features
 
+- User registration and login.
 - JWT-based authentication and protected routes.
-- User registration, login, and email verification.
-- Firebase phone authentication.
-- One-to-one conversations and chat management.
+- One-to-one chat functionality.
 - Real-time messaging using Socket.IO.
 - Online/offline user presence.
 - Message read receipts.
 - Message pagination and optimized retrieval.
 - Image and document sharing.
-- Message deletion for yourself and everyone.
+- Message deletion for me and everyone.
 - Chat deletion for individual users.
 - MongoDB indexing and database optimization.
-- Cloudinary-based media storage.
+- Firebase phone authentication.
 
 ### Cloud & DevOps Implementation
 
 - Dockerized frontend and backend services.
-- Multi-container application deployment using Docker Compose.
+- Multi-container application architecture using Docker Compose.
 - AWS EC2 deployment.
 - Nginx reverse proxy configuration.
-- HTTPS configuration with SSL certificates.
+- HTTPS and SSL configuration.
 - CI/CD automation using GitHub Actions.
-- Automated deployment workflow.
+- Automated deployment workflows.
 - Production environment configuration and management.
 
-### Production Deployment
+### Current Development Focus
 
-**Frontend:** https://d2sdc6rw19dxu4.cloudfront.net
+- Improving email verification and authentication workflows.
+- Strengthening error handling and security.
+- Polishing production deployment and configuration.
+- Improving backend reliability and maintainability.
 
-**Backend:** https://whatsappx.ddns.net
+**Tech Stack:** Node.js, Express.js, React, MongoDB, Mongoose, Socket.IO, JWT, Firebase, Cloudinary, Docker, Docker Compose, AWS EC2, Nginx, GitHub Actions.
 
-### Repository
+**Status:** Actively maintained and undergoing feature improvements.
 
-**GitHub:** https://github.com/Harshjadhav003/WhatsApp
-
-**Status:** Production deployed and core functionality tested.
+**Repository:** [WhatsApp](https://github.com/Harshjadhav003/WhatsApp)
 
 ---
 
@@ -128,7 +151,7 @@ A full-stack stock trading platform inspired by Zerodha Kite, built using the ME
 
 ## 3. Airbnb Clone — Full-Stack Property Listing Platform
 
-A full-stack accommodation listing application featuring property management, authentication, and interactive maps.
+A full-stack accommodation listing application featuring property management, authentication, image uploads, and interactive maps.
 
 ### Features
 
@@ -141,31 +164,37 @@ A full-stack accommodation listing application featuring property management, au
 
 **Live Application:** https://airbin-fullstack-1-32hl.onrender.com/listings
 
-**Repository:** https://github.com/Harshjadhav003/AIRBNB
+**Repository:** [AIRBNB](https://github.com/Harshjadhav003/AIRBNB)
 
 ---
 
 ## 4. NeuraChat — AI-Powered Chat Application
 
-An AI-powered chatbot application integrating LLM APIs with a backend application.
+An AI-powered chatbot application integrating Large Language Model APIs with a backend application.
 
 ### Features
 
 - AI-powered conversations.
 - OpenRouter API integration.
-- Backend API integration using Node.js and Express.
+- Backend integration using Node.js and Express.
 - JWT-based authentication.
 - Responsive chat interface.
 
-**Repository:** https://github.com/Harshjadhav003/NeuraChat-1
+**Repository:** [NeuraChat-1](https://github.com/Harshjadhav003/NeuraChat-1)
 
 ---
 
-# Data Structures & Algorithms
+# 🧠 Data Structures & Algorithms
 
-Practicing DSA using Java with a focus on problem-solving, logical thinking, and technical interview preparation.
+Practicing Data Structures & Algorithms using Java, focusing on problem-solving, logical thinking, and technical interview preparation.
 
-### Topics
+### 📊 Problem-Solving Progress
+
+- **100+ LeetCode problems solved**
+- Primary programming language: Java.
+- Consistent practice of coding patterns and problem-solving techniques.
+
+### Topics Practiced
 
 - Arrays and Strings
 - Hashing
@@ -177,43 +206,63 @@ Practicing DSA using Java with a focus on problem-solving, logical thinking, and
 - Bit Manipulation
 - Greedy Algorithms
 - Recursion and Backtracking
+- Prefix Sum
 
-**LeetCode:** https://leetcode.com/u/harshvardhan_jadhav/
+**LeetCode:** [View My LeetCode Profile](https://leetcode.com/u/harshvardhan_jadhav/)
 
-**DSA Repository:** https://github.com/Harshjadhav003/java-dsa
+**DSA Repository:** [java-dsa](https://github.com/Harshjadhav003/java-dsa)
 
 ---
 
-# Current Engineering Focus
+# ☁️ Cloud & DevOps Learning
+
+Actively developing practical knowledge of cloud infrastructure, containerization, deployment automation, and cloud-native application architecture.
+
+### Areas of Focus
+
+- **AWS EC2:** Application hosting and server management.
+- **AWS S3:** Object storage.
+- **AWS CloudFront:** Content delivery.
+- **Docker:** Application containerization.
+- **Docker Compose:** Multi-container application management.
+- **GitHub Actions:** CI/CD automation.
+- **Linux:** Server administration.
+- **Nginx:** Reverse proxy and web server configuration.
+- **Kubernetes:** Container orchestration and cloud-native architecture.
+
+---
+
+# 🎯 Current Engineering Focus
 
 | Area | Focus |
 |---|---|
-| Backend Engineering | API design, authentication, database optimization |
+| Backend Engineering | REST APIs, authentication, database optimization |
+| Real-Time Systems | Socket.IO, WebSockets, Redis |
 | Cloud Computing | AWS, EC2, S3, CloudFront |
 | Containerization | Docker, Docker Compose |
-| DevOps | CI/CD, GitHub Actions, automated deployments |
+| DevOps | GitHub Actions, CI/CD, automated deployments |
 | Orchestration | Kubernetes |
 | System Design | Scalable architecture, distributed systems |
 | Problem Solving | Java, DSA, LeetCode |
 
 ---
 
-# Engineering Philosophy
+# 💡 Engineering Philosophy
 
-> Build → Understand → Containerize → Deploy → Monitor → Improve
+> Build → Understand → Containerize → Deploy → Improve
 
-I believe in learning engineering concepts through practical implementation, understanding architectural decisions, and taking applications beyond the development environment into real-world deployment.
+I believe in learning engineering concepts through practical implementation, understanding architectural decisions, and taking applications beyond the development environment.
 
-Currently working towards becoming a strong **Backend & Cloud Engineer** by continuously building, deploying, and improving real-world applications.
+My goal is to become a strong **Backend & Cloud Engineer** by continuously building real-world applications, improving problem-solving skills, and exploring modern cloud technologies.
 
 ---
 
-### Let's Connect
+# 🤝 Let's Connect
 
-**GitHub:** https://github.com/Harshjadhav003
+[![GitHub](https://img.shields.io/badge/GitHub-Harshjadhav003-181717?style=for-the-badge&logo=github)](https://github.com/Harshjadhav003)
 
-**LinkedIn:** https://www.linkedin.com/in/harsh-jadhav-dev/
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Harshvardhan_Jadhav-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/harsh-jadhav-dev/)
 
-**LeetCode:** https://leetcode.com/u/harshvardhan_jadhav/
+[![LeetCode](https://img.shields.io/badge/LeetCode-Harshvardhan_Jadhav-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/harshvardhan_jadhav/)
 
-Always learning. Always building. Always improving.
+**Always learning. Always building. Always improving.**
