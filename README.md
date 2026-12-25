@@ -1,191 +1,219 @@
-# Hi 👋, I'm Harshvardhan Jadhav
+# Hi I'm Harshvardhan Jadhav
 
-### Backend-Focused Full Stack Developer
+### Backend & Cloud-Focused Software Developer
 
-Passionate about building scalable web applications and real-time systems using the MERN stack, Redis, Socket.IO, and Docker.
+Building scalable backend applications, real-time systems, and cloud-deployed solutions.
 
-Currently focused on backend engineering, system design, DevOps fundamentals, distributed systems, and problem solving with Java & DSA.
+Interested in **Backend Engineering, AWS, DevOps, System Design, and Distributed Systems.**
 
 ---
 
 ## About Me
 
-- Building scalable full-stack applications using MERN stack
-- Exploring real-time architectures with Socket.IO & Redis
-- Dockerizing and deploying production-ready applications
-- Deploying applications on Vercel, Render, and cloud platforms
-- Practicing DSA in Java with **100+ problems solved**
-- Building a **WhatsApp Backend** to strengthen backend engineering concepts
-- Interested in Backend Engineering, DevOps, Cloud, and scalable architectures
+- Building full-stack and backend-focused applications using the MERN stack.
+- Developing real-time systems using Socket.IO and Redis.
+- Building and deploying production applications using AWS and Docker.
+- Working with Docker Compose, CI/CD pipelines, and cloud infrastructure.
+- Configuring Linux servers, Nginx, HTTPS, and production environments.
+- Practicing Data Structures & Algorithms using Java.
+- Exploring Kubernetes, distributed systems, and scalable backend architecture.
 
 ---
 
 ## Tech Stack
 
-### Frontend
+### Programming Languages
+Java, JavaScript, SQL
 
+### Frontend
 HTML, CSS, JavaScript, React.js
 
 ### Backend
-
 Node.js, Express.js, REST APIs, JWT Authentication, Socket.IO
 
-### Database & Cache
+### Database & Caching
+MongoDB, Mongoose, Redis
 
-MongoDB, SQL, Redis
+### Cloud & DevOps
+AWS EC2, AWS S3, CloudFront, Docker, Docker Compose, Kubernetes, GitHub Actions, CI/CD
 
-### DevOps & Tools
+### Tools & Platforms
+Git, GitHub, Linux, Nginx, Postman, Vercel, Render, Cloudinary, Firebase
 
-Docker, Kubernetes, Git, GitHub, Postman, Vercel, Render
-
-### Programming & Problem Solving
-
-Java, Data Structures & Algorithms, System Design
-
----
-
-## Featured Projects
-
-### Zerodha Clone — Real-Time Trading Platform
-
-A scalable full-stack stock trading platform inspired by Zerodha Kite.
-
-#### Features
-
-- JWT Authentication & Authorization
-- Real-time stock price updates
-- Socket.IO based live trading system
-- Redis caching for optimized performance
-- Dockerized application architecture
-- Holdings & portfolio management dashboard
-
-#### Live Links
-
-**Frontend:**  
-https://zerodha-iota-azure.vercel.app/
-
-**Backend API:**  
-https://docker-setup-backend-latest.onrender.com
-
-**Dashboard:**  
-https://zerodha-dashboard-iota.vercel.app/
-
-#### Repositories
-
-**Main:**  
-https://github.com/Harshjadhav003/ZERODHA
-
-**Backend:**  
-https://github.com/Harshjadhav003/zerodha-backend
-
-**Frontend:**  
-https://github.com/Harshjadhav003/zerodha-frontend
-
-**Dashboard:**  
-https://github.com/Harshjadhav003/zerodha-dashboard
-
-**Docker Setup:**  
-https://github.com/Harshjadhav003/zerodha-docker
+### Core Concepts
+Data Structures & Algorithms, OOP, System Design, Authentication, Real-Time Communication, Distributed Systems
 
 ---
 
-### WhatsApp Backend — In Progress 🚧
+# Featured Projects
 
-A backend-focused real-time messaging system inspired by WhatsApp, built to strengthen production-level backend engineering concepts.
+## 1. WhatsApp Clone — Production-Deployed Real-Time Messaging Application
 
-#### Current Progress
+A full-stack real-time messaging application inspired by WhatsApp, built with the MERN stack and deployed on AWS.
 
-- Node.js & Express backend
-- MongoDB & Mongoose
-- User registration & login
-- Password hashing with bcrypt
-- JWT authentication
-- Protected routes with authentication middleware
-- Chat APIs
-- Message APIs
-- Chat & Message data models
-- Socket.IO integration planned
+Designed to implement practical backend engineering concepts, authentication, real-time communication, file handling, and production deployment.
 
-#### Current Focus
+### Key Features
 
-- Real-time messaging
-- WebSocket architecture
-- Authentication & authorization
-- Scalable backend architecture
-- MongoDB optimization
-- Production-ready backend practices
+- JWT-based authentication and protected routes.
+- User registration, login, and email verification.
+- Firebase phone authentication.
+- One-to-one conversations and chat management.
+- Real-time messaging using Socket.IO.
+- Online/offline user presence.
+- Message read receipts.
+- Message pagination and optimized retrieval.
+- Image and document sharing.
+- Message deletion for yourself and everyone.
+- Chat deletion for individual users.
+- MongoDB indexing and database optimization.
+- Cloudinary-based media storage.
 
-**Status:** 🚧 Actively building
+### Cloud & DevOps Implementation
 
----
+- Dockerized frontend and backend services.
+- Multi-container application deployment using Docker Compose.
+- AWS EC2 deployment.
+- Nginx reverse proxy configuration.
+- HTTPS configuration with SSL certificates.
+- CI/CD automation using GitHub Actions.
+- Automated deployment workflow.
+- Production environment configuration and management.
 
-### Airbnb Clone
+### Production Deployment
 
-Full-stack property listing platform with authentication, CRUD operations, and backend integration.
+**Frontend:** https://d2sdc6rw19dxu4.cloudfront.net
 
-**Live:**  
-https://airbin-fullstack-1-32hl.onrender.com/listings
+**Backend:** https://whatsappx.ddns.net
 
-**Repository:**  
-https://github.com/Harshjadhav003/AIRBNB
+### Repository
 
----
+**GitHub:** https://github.com/Harshjadhav003/WhatsApp
 
-### NeuraChat — AI Chatbot
-
-AI-powered chatbot application with backend integration and responsive UI.
-
-**Repository:**  
-https://github.com/Harshjadhav003/NeuraChat-1
+**Status:** Production deployed and core functionality tested.
 
 ---
 
-## DSA & Problem Solving 
+## 2. Zerodha Clone — Real-Time Trading Platform
 
-Currently practicing **Data Structures & Algorithms in Java** with a focus on interview and placement preparation.
+A full-stack stock trading platform inspired by Zerodha Kite, built using the MERN stack with Redis and Socket.IO.
 
-### Progress
+### Features
 
-- **100+ LeetCode problems solved**
-- Java
-- Arrays
-- Strings
+- JWT authentication and authorization.
+- Trading dashboard and portfolio management.
+- Real-time application updates.
+- Socket.IO-based communication.
+- Redis caching.
+- Holdings and portfolio management.
+- Dockerized application architecture.
+
+### Live Applications
+
+**Frontend:** https://zerodha-iota-azure.vercel.app/
+
+**Backend API:** https://docker-setup-backend-latest.onrender.com
+
+**Dashboard:** https://zerodha-dashboard-iota.vercel.app/
+
+### Repositories
+
+- [Main Repository](https://github.com/Harshjadhav003/ZERODHA)
+- [Backend](https://github.com/Harshjadhav003/zerodha-backend)
+- [Frontend](https://github.com/Harshjadhav003/zerodha-frontend)
+- [Dashboard](https://github.com/Harshjadhav003/zerodha-dashboard)
+- [Docker Setup](https://github.com/Harshjadhav003/zerodha-docker)
+
+---
+
+## 3. Airbnb Clone — Full-Stack Property Listing Platform
+
+A full-stack accommodation listing application featuring property management, authentication, and interactive maps.
+
+### Features
+
+- User authentication and authorization.
+- Create, update, and delete property listings.
+- Image uploads using Cloudinary.
+- MongoDB database integration.
+- Interactive maps using Leaflet.
+- Server-side rendering using EJS.
+
+**Live Application:** https://airbin-fullstack-1-32hl.onrender.com/listings
+
+**Repository:** https://github.com/Harshjadhav003/AIRBNB
+
+---
+
+## 4. NeuraChat — AI-Powered Chat Application
+
+An AI-powered chatbot application integrating LLM APIs with a backend application.
+
+### Features
+
+- AI-powered conversations.
+- OpenRouter API integration.
+- Backend API integration using Node.js and Express.
+- JWT-based authentication.
+- Responsive chat interface.
+
+**Repository:** https://github.com/Harshjadhav003/NeuraChat-1
+
+---
+
+# Data Structures & Algorithms
+
+Practicing DSA using Java with a focus on problem-solving, logical thinking, and technical interview preparation.
+
+### Topics
+
+- Arrays and Strings
 - Hashing
-- Binary Search
 - Two Pointers
 - Sliding Window
-- Recursion & Backtracking
-- Prefix Sum
-- More topics continuously being added
+- Binary Search
+- Sorting
+- Matrix
+- Bit Manipulation
+- Greedy Algorithms
+- Recursion and Backtracking
 
-### LeetCode
+**LeetCode:** https://leetcode.com/u/harshvardhan_jadhav/
 
-[View my LeetCode Profile](https://leetcode.com/u/harshvardhan_jadhav/)
-
-**DSA Progress:** 100+ problems solved and continuously improving 
-
----
-
-## Current Focus
-
-- Backend Engineering
-- Real-Time Systems
-- WhatsApp Backend
-- Docker & Kubernetes
-- DevOps & CI/CD
-- System Design
-- Distributed Systems
-- Java & DSA
-- Cloud Deployment
+**DSA Repository:** https://github.com/Harshjadhav003/java-dsa
 
 ---
 
-## Learning Philosophy
+# Current Engineering Focus
 
-> Build → Understand → Practice → Deploy → Improve
-
-Currently focused on becoming a strong **Backend Engineer** by building real-world systems and consistently improving problem-solving skills.
+| Area | Focus |
+|---|---|
+| Backend Engineering | API design, authentication, database optimization |
+| Cloud Computing | AWS, EC2, S3, CloudFront |
+| Containerization | Docker, Docker Compose |
+| DevOps | CI/CD, GitHub Actions, automated deployments |
+| Orchestration | Kubernetes |
+| System Design | Scalable architecture, distributed systems |
+| Problem Solving | Java, DSA, LeetCode |
 
 ---
 
-Always learning and building scalable systems 
+# Engineering Philosophy
+
+> Build → Understand → Containerize → Deploy → Monitor → Improve
+
+I believe in learning engineering concepts through practical implementation, understanding architectural decisions, and taking applications beyond the development environment into real-world deployment.
+
+Currently working towards becoming a strong **Backend & Cloud Engineer** by continuously building, deploying, and improving real-world applications.
+
+---
+
+### Let's Connect
+
+**GitHub:** https://github.com/Harshjadhav003
+
+**LinkedIn:** https://www.linkedin.com/in/harsh-jadhav-dev/
+
+**LeetCode:** https://leetcode.com/u/harshvardhan_jadhav/
+
+Always learning. Always building. Always improving.
